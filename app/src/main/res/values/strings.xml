@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Viewer</string>
+    <string name="nav_deck">DECK</string>
+    <string name="nav_tuner">YOUTUBE</string>
+    <string name="nav_tapes">TAPES</string>
+    <string name="deck_subtitle">HI-FI STEREO VCR</string>
+    <string name="empty_tape_title">NO CASSETTE LOADED</string>
+    <string name="empty_tape_subtitle">Browse YouTube in the Tuner or paste any YouTube link to insert a tape into the VCR deck.</string>
+    <string name="action_open_tuner">OPEN YOUTUBE</string>
+    <string name="action_paste_link">LOAD LINK</string>
+    <string name="action_insert_tape">INSERT INTO VCR DECK</string>
+    <string name="cd_play">Play</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_stop">Stop</string>
+    <string name="cd_rewind">Rewind</string>
+    <string name="cd_fast_forward">Fast Forward</string>
+    <string name="cd_eject">Eject Tape</string>
+    <string name="cd_jog_wheel">Jog Shuttle Wheel</string>
+    <string name="cd_fullscreen">Toggle Fullscreen Monitor</string>
+</resources>

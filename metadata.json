@@ -1,0 +1,6 @@
+{
+  "name": "Viewer",
+  "description": "A YouTube wrapper styled as a virtual VCR control deck with tactile transport buttons, jog/shuttle wheel, A-B looping, and timestamped tape cues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
